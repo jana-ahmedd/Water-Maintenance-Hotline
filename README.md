@@ -7,9 +7,9 @@ It helps organize complaints , track solved incidents, manage pipeline segments 
 
 **2. Data structures Used :**
 
-    Stack : Stores recently solved incidents.
+    Stack : Stores recently solved incidents(LIFO).
    
-    Queue : Stores leak reports waiting for maintenance.
+    Queue : Stores leak reports waiting for maintenance(FIFO).
    
     Linked List : Manages pipeline segments records.
    
@@ -19,9 +19,24 @@ It helps organize complaints , track solved incidents, manage pipeline segments 
 
 **3. Algorithms Used :**
    project uses searching to help find and organize records easily .
+
+   
+**4. Main features :**
+
+**.** Add, update, delete and display pipeline segment records.
+
+**.**  Manage leak reports waiting for maintenance crew.
+
+**.** Store recently solved incidents.
+
+**.** Search for incidents using their IDs
+
+**.** Use searching and sorting algorithm to manage records.
+
+**.** Safe Exit option.
    
 
-**4. Setup and Running the project :**
+**5. Setup and Running the project :**
 
 **Setup:**
 
@@ -45,17 +60,6 @@ It helps organize complaints , track solved incidents, manage pipeline segments 
 **.** The main menu will appear on the screen.
 
 
-**5. Main features :**
-
-**.** Add and manage pipeline segment records.
-
-**.** Store recently solved incidents.
-
-**.** Manage leak reports waiting for maintenance crew.
-
-**.** Search for incidents using their IDs
-
-**.** Use searching and sorting algorithm to manage records.
 
 
 **6. Technologies Used :**
