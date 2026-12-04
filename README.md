@@ -1,1 +1,69 @@
 # Water-Maintenance-Hotline
+**1. Project Description :**
+
+ Water Maintenance Hotline system is a C++ console application designed to manage water leakage   reports and pipeline maintenance records. 
+
+It helps organize complaints , track solved incidents, manage pipeline segments and search for incidents.
+
+**2. Data structures Used :**
+
+    Stack : Stores recently solved incidents.
+   
+    Queue : Stores leak reports waiting for maintenance.
+   
+    Linked List : Manages pipeline segments records.
+   
+    Binary Search tree(BST) : organizes incidents for searching by ID.
+    
+   
+
+**3. Algorithms Used :**
+   project uses searching to help find and organize records easily .
+   
+
+**4. Setup and Running the project :**
+
+**Setup:**
+
+**.** Download or clone the project from Github .
+
+**.** Open the project files using VS code or any C++ IDE .
+
+**.** Make sure a C++ compiler is installed .
+
+**Build:**
+
+**.** Compile the source code using a C++ compiler.
+
+**.** Make sure all project files are included during compilation .
+
+
+**Run:**
+
+**.** Run the compiled program.
+
+**.** The main menu will appear on the screen.
+
+
+**5. Main features :**
+
+**.** Add and manage pipeline segment records.
+
+**.** Store recently solved incidents.
+
+**.** Manage leak reports waiting for maintenance crew.
+
+**.** Search for incidents using their IDs
+
+**.** Use searching and sorting algorithm to manage records.
+
+
+**6. Technologies Used :**
+
+**.** C++
+
+**.** Data Structures and Algorithms
+
+**.** Vs code
+
+**.** Github
