@@ -18,7 +18,11 @@ It helps organize complaints , track solved incidents, manage pipeline segments 
    
 
 **3. Algorithms Used :**
-   project uses searching to help find and organize records easily .
+
+   **-** Linear Search : Used to find specific records by their ID .
+
+   **-** Bubble sort : Used to sort records in ascending order.
+   
 
    
 **4. Main features :**
