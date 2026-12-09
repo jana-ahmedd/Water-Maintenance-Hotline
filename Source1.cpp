@@ -60,7 +60,7 @@ int main() {
 
 	do {
 		cout << "\n==================================\n";
-		cout << "        SOLVED INCIDENTS STACK\N";
+		cout << "        SOLVED INCIDENTS STACK\n";
 		cout << "====================================\n";
 
 		cout << "1. Add solved incident (Push)\n";
@@ -81,7 +81,7 @@ int main() {
 			break;
 
 		case 2:
-			pop()
+			pop();
 			break;
 
 		case 3:
