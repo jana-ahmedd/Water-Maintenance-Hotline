@@ -20,6 +20,9 @@ bool queueisFull() {
 }
 
 bool reportIdExists(int id) {
+    if (queueisEmpty()) {
+        return false;
+    }
     for (int i = front;i <= rear;i++) {
         if (reportID[i] == id) {
             return true;
@@ -127,3 +130,4 @@ void displayQueue() {
         cout << "Report ID: " << reportID[i] << " | Location: " << location[i] << endl;
     }
 }
+
