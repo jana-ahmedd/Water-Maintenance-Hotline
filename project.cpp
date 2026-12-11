@@ -557,8 +557,7 @@ int main() {
         cout << "2. Delete Segment\n";
         cout << "3. Search Segment\n";
         cout << "4. Display All Segments\n";
-
-        cout << "\n---------- QUEUE ----------\n";
+        
         cout << "5. Add Leak Report (Enqueue)\n";
         cout << "6. Process Report (Dequeue)\n";
         cout << "7. Show First Report\n";
@@ -566,13 +565,11 @@ int main() {
         cout << "9. Display Queue Size\n";
         cout << "10. Linear Search Report\n";
         cout << "11. Bubble Sort Reports by ID\n";
-
-        cout << "\n---------- STACK ----------\n";
+        
         cout << "12. Remove Last Solved Incident (Pop)\n";
         cout << "13. Show Last Solved Incident (Peek)\n";
         cout << "14. Display Solved Incidents\n";
 
-        cout << "\n---------- BST ----------\n";
         cout << "15. Search Incident\n";
         cout << "16. Display Inorder\n";
         cout << "17. Display Preorder\n";
