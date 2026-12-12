@@ -30,7 +30,7 @@ int main() {
         cout << "12. Remove Last Solved Incident (Pop)\n";
         cout << "13. Show Last Solved Incident (Peek)\n";
         cout << "14. Display Solved Incidents\n";
-        cout << "15. Display size : \n";
+        cout << "15. Display size \n";
         cout << "----------------------------------------------\n";
         cout << "16. Search Incident\n";
         cout << "17. Display Inorder\n";
@@ -51,17 +51,36 @@ int main() {
         }
 
         switch (choice) {
-        case 1: addSegment(); break;
-        case 2: deleteSegment(); break;
-        case 3: searchSegment(); break;
-        case 4: traverseList(); break;
-        case 5: enqueue(); break;
-        case 6: dequeue(); break;
-        case 7: showFront(); break;
-        case 8: displayQueue(); break;
-        case 9: cout << "Queue Size: " << getSize() << endl; break;
-
-        case 10:
+        case 1:
+            addSegment();
+            break;
+        case 2:
+            deleteSegment();
+            break;
+        case 3:
+            searchSegment();
+            break;
+        case 4:
+            traverseList();
+            break;
+        case 5:
+            enqueue(); 
+            break;
+        case 6:
+            dequeue();
+            break;
+        case 7: 
+            showFront(); 
+            break;
+        case 8:
+            displayQueue(); 
+            break;
+            
+        case 9: 
+            cout << "Queue Size: " << getSize() << endl;
+            break;
+            
+           case 10:
             if (queueisEmpty()) {
                 cout << "Queue is empty!\n";
                 break;
@@ -74,7 +93,6 @@ int main() {
                 break;
             }
             result = linearSearch(id);
-            cout << endl;
             if (result != -1) {
                 cout << "Report found!\n";
                 cout << "Report ID: " << reportID[result]
@@ -92,10 +110,18 @@ int main() {
             }
             break;
 
-        case 12: pop(); break;
-        case 13: peek(); break;
-        case 14: display(); break;
-        case 15: cout << "Number of solved incidents: " << size() << endl; break;
+        case 12:
+            pop();
+            break;
+        case 13:
+            peek();
+            break;
+        case 14:
+            display(); 
+            break;
+        case 15:
+            cout << "Number of solved incidents: " << size() << endl;
+            break;
 
         case 16: {
             cout << "Enter Incident ID to search: ";
@@ -137,8 +163,12 @@ int main() {
             }
             break;
 
-        case 20: cout << "Number of Incidents: " << countNodes(root) << endl; break;
-        case 21: cout << "Tree Height: " << treeHeight(root) << endl; break;
+        case 20:
+            cout << "Number of Incidents: " << countNodes(root) << endl; 
+            break;
+        case 21:
+            cout << "Tree Height: " << treeHeight(root) << endl; 
+            break;
 
         case 22:
             cout << "Enter Incident ID to delete: ";
@@ -157,8 +187,11 @@ int main() {
             }
             break;
 
-        case 0: cout << "Exiting Water Maintenance System...\n"; break;
-        default: cout << "Invalid Choice! Try again.\n";
+        case 0:
+            cout << "Exiting Water Maintenance System...\n"; 
+            break;
+        default:
+            cout << "Invalid Choice! Try again.\n";
         }
 
     } while (choice != 0);
